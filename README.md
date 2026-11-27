@@ -7,7 +7,7 @@ An analysis of about 75,000 TTC subway delay records, built with SQL (DuckDB) an
 
 ## Question
 
-What causes the most subway delay time, and has that changed since 2023?
+What causes the most subway delay time, and has that changed since 2023? While doing this project however, I did divert to other analyses.
 
 ## Data
 
