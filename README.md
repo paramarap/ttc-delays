@@ -99,9 +99,3 @@ Rules propose a theme for every code, and `raw/theme_overrides.csv` changes any 
 - Station names are cleaned by rules, so a few variants may remain.
 - Code descriptions are missing for codes added in 2026.
 - A code in the data is what the TTC recorded, not a verified root cause.
-
-## Next steps
-
-- Practice joins and combining tables from a blank file.
-- Learn window functions properly.
-- Look into the `Min Gap` column, which this analysis does not use.
